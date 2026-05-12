@@ -1,0 +1,67 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple JSON Example</title>
+</head>
+<body>
+    <h2>Student Info</h2>
+    <p id="demo"></p>
+    <script>
+        let data='{"name":"Ashana","marks":90}';
+        let obj=JSON.parse(data);
+        document.getElementById("demo").innerHTML=obj.name +"got"+ obj.marks +"marks";
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Convert object to JSON</h3>
+    <p id="demo"></p>
+    <script>
+        let Student={name:"Simran Sachdeva",marks:85};
+        let jsonData=JSON.stringify(Student);
+        document.getElementById("demo").innerHTML=jsonData;
+    </script>
+</body> 
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box">
+        <h2 class="title">welcome</h2>
+        <p class="text"> paragraph 1</p>
+        <p class="text">paragraph 2</p>
+        <button onclick="useSelectors()">click me</button>
+    </div>
+    <script>
+        function useSelectors(){
+            let box=document.getElementById("box");
+            box.style.border="2px solid black";
+
+            let firstPara=document.querySelector(".text");
+            firstPara.style.color="blue";
+
+            let allPara=document.querySelectorAll(".text");
+
+            allPara.forEach(function(p){
+                p.style.backgroundColor="yellow";
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello JS</title>
+</head>
+<body>
+    <!-- <button id="btn">Click me</button>
+    <script>
+        const btn=document.getElementById("btn");
+        btn.addEventListener("click",function(){
+            console.log(this);
+        });
+
+        btn.addEventListener("click",()=>{
+            console.log(this);
+        });
+    </script> -->
+    <!-- <button onclick="counter()">Click Counter</button>
+    <script>
+        function outer(){
+            let count=0;
+
+            return function inner(){
+            count++;
+            alert("Count="+count);
+        };
+    }
+
+    const counter=outer();
+    </script> -->
+    <!-- <button onclick="process(showMessage)">Click</button>
+    <script>
+        function process(callback){
+            callback();
+        }
+        function showMessage(){
+            alert("Callback Funstion Executed!");
+        }
+    </script> -->
+    <input type="text" id="name" placeholder="Enter name">
+    <button onclick="display()">Submit</button>
+    <p id="output"></p>
+    <script>
+        const display=()=>{
+            let name=document.getElementById("name").value;
+            
+        }
+    </script>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Queen 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive;
+            background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+            overflow-x: hidden;
+            color: white;
+        }
+
+        h1 {
+            margin-top: 80px;
+            font-size: 38px;
+            min-height: 60px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            margin: 15px;
+            font-size: 18px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+            background: white;
+            color: #ff1493;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+        }
+
+        .card {
+            display: none;
+            background: rgba(255,255,255,0.2);
+            padding: 25px;
+            border-radius: 20px;
+            width: 80%;
+            max-width: 500px;
+            margin: 30px auto;
+            backdrop-filter: blur(10px);
+        }
+
+        img {
+            width: 250px;
+            margin-top: 15px;
+            border-radius: 20px;
+        }
+
+        .heart {
+            position: fixed;
+            bottom: -10px;
+            font-size: 20px;
+            animation: float 5s linear infinite;
+            color: #ff1493;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); opacity: 1; }
+            100% { transform: translateY(-100vh); opacity: 0; }
+        }
+
+        #noBtn {
+            position: absolute;
+        }
+
+        .home {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="home" class="home">
+    <h1 id="typing"></h1>
+    <button class="btn" onclick="showPage('letter')">Love💌</button>
+    <button class="btn" onclick="showPage('surprise')">MY CUTEI 🎁</button>
+</div>
+
+<div class="card" id="letter">
+    <h2>My Love 💖</h2>
+    <p>
+        You are my favorite notification <br><br>
+        My daily happiness update ☀️<br><br>
+        If love was coding, you’d be my perfect syntax 💻❤️<br><br>
+        Even my dark mode turns pink when I think about you 💕<br><br>
+        Life feels softer, brighter, and warmer because of you.
+    </p>
+    <button class="btn" onclick="showPage('home')">Back</button>
+</div>
+
+<div class="card" id="surprise">
+    <h2>You + Me = Forever 💞</h2>
+    <p>
+        Warning ⚠️<br>
+        Excessive cuteness detected.<br><br>
+        I plan to annoy you forever. Professionally.
+    </p>
+
+    <img src="https://i.imgur.com/3ZQ3ZQx.gif">
+
+    <br><br>
+    <h3>Will you be mine? 💍</h3>
+    <button class="btn" onclick="showPage('loveLetter')">Yes 💖</button>
+    <button class="btn" id="noBtn">No {don't even think}😅</button>
+    <br><br>
+    <button class="btn" onclick="showPage('home')">Back</button>
+</div>
+
+<div class="card" id="loveLetter">
+    <h2>Happy Valentine's Day, My Love! 💕</h2>
+    <p>
+        My dearest baby,<br><br>
+        As Valentine's Day approaches, I find myself overwhelmed with gratitude for having you in my life. You are the sweetest melody in my heart, the brightest star in my sky, and the warmest embrace on a chilly night. Every moment with you feels like a celebration of love, filled with laughter, tenderness, and endless joy.<br><br>
+        From the first time our eyes met, I knew you were the one who would make my world complete. Your smile lights up my days, your touch ignites my soul, and your love fills me with a happiness I never thought possible. You are my everything – my confidant, my partner in crime, and the love of my life.<br><br>
+        On this Valentine's Day, I promise to cherish you, adore you, and love you more with each passing day. Let's create more memories together, share more dreams, and build a future filled with passion and devotion.<br><br>
+        Forever yours,<br>
+        oo mr. 💖<br><br>
+        Roses are red, violets are blue, my love for you is endless and true! 🌹💕
+    </p>
+    <button class="btn" onclick="showPage('home')">Back</button>
+</div>
+
+<audio autoplay loop id="bg-music">
+  <source src="https://audio.com/bharath-kumar-1841340070930269/audio/saiyaara-instrumental.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+    const text = "Are you made of WiFi baby? Because I feel the strongest connection with you 💘";
+    let i = 0;
+    function typeWriter() {
+        if (i < text.length) {
+            document.getElementById("typing").innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typeWriter, 60);
+        }
+    }
+    typeWriter();
+
+    function showPage(pageId) {
+        
+        const pages = document.querySelectorAll('.card, .home');
+        pages.forEach(page => page.style.display = 'none');
+        document.getElementById(pageId).style.display = 'block';
+    }
+
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "💖";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = Math.random() * 3 + 2 + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 5000);
+    }
+
+    setInterval(createHeart, 300);
+    const noBtn = document.getElementById("noBtn");
+
+    noBtn.addEventListener("mouseover", function() {
+        noBtn.style.left = Math.random() * window.innerWidth + "px";
+        noBtn.style.top = Math.random() * window.innerHeight + "px";
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--<button onclick="alert('Happy Birthday.')"></button>-->
+    <!--<h2>What can javascript Do?</h2>
+    <p>Javascript can change the style of an HTML element.</p>
+    <button type="button"onclick="document.getElementById('myImage').src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUPIfiGgUML8G3ZqsNLHfaCnZK3I5g4tJabQ&s'">Turn on light</button>
+    <img id="myImage" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUPIfiGgUML8G3ZqsNLHfaCnZK3I5g4tJabQ&s" style="width:100 px">
+    <button onclick="document.getElementById('myImage').src='https://www.equinetmedia.com/hubfs/How-to-find-b2b-blog-images.png'">Turn off the light</button>-->
+    <!--<p id="demo">Javascript can hide HTML elements.</p>
+    <button type="button" onclick="document.getElementById('demo').style.display='none'">Cick me</button>-->
+    <!-- <h2>Change Background</h2>
+    <h1 id="clock"></h1> -->
+    <!-- <p>My first paragraph.</p> -->
+    <!-- <p id="demo"></p> -->
+        <!-- document.getElementById("demo").innerHTML="<h2>Hello world</h2>"
+        // document.getElementById("demo").innerText="Hello World";   
+        // document.write(5+6);-->
+        <!-- <button type="button" onclick="document.write(5+6)">Try it</button> -->
+    <!-- <script>
+        let marks=82;
+        if(marks>=90){
+            document.write("Grade A");
+        }
+        else if(marks>=60){
+            document.write("Grade B");
+        }
+        else{
+            document.write("Grade C")
+        }
+    </script> -->
+    <!-- <input type="text" id="user" placeholder="Username"><br><br>
+    <input type="password" id="pass" placeholder="Password"><br><br>
+    <button onclick="login()">Login</button>
+    <p id="msg"></p>
+    <script>
+        function login(){
+            let u=document.getElementById("user").value;
+            let p=document.getElementById("pass").value;
+
+            if(u==="admin"&& p==="123"){
+                document.getElementById("msg").innerHTML="Login Succesful";
+            }
+            else{
+                document.getElementById("msg").innerHTML="Invalid Credentials"
+            }
+        }
+    </script> -->
+    <!-- <script>
+        setInterval(showTime,1000);
+        function showTime(){
+            let time=new Date();
+            document.getElementById("clock").innerHTML=time.toLocaleTimeString();
+        }
+    </script> -->
+    <!-- <button onclick="changeColor()">Change</button>
+    <script>
+        function changeColor(){
+            let colors=["red","green","blue","yellow","pink"];
+            let random=Math.floor(Math.random()*colors.length);
+            document.body.style.backgroundColor=colors[random]; 
+        } -->
+    <!-- <h2>3 Attempts allowed</h2>
+    <input type="password" id="pwd">
+    <button onclick="check()">Submit"</button>
+    <p id="msg"></p>
+    <script>
+        let attempts=0;
+        function check(){
+            attempts++;
+            if(document.getElementById("pwd").value==="admin"){
+                document.getElementById("msg").innerHTML="Access Granted";
+            }
+            else if(attempts<3){
+                document.getElementById("msg").innerHTML="Wrong Password Attempts left:"+(3-attempts);
+            }
+            else{
+                document.getElementById("msg").innerHTML="Account Locked";
+            }
+        }
+    </script> -->
+    <!-- <h3>Open console to see the Output</h3>
+    <script>
+        let x=10;
+        function showA(){
+            let a=5;
+            console.log("Function Declaration:a=",a);
+        }
+        const showB=function(){
+            let b=15;
+            console.log("Function Expression:b=",b);
+        }
+        const showC=()=>{
+            let c=25;
+            console.log("Arroe Function:c=",c);
+        }
+        showA();
+        showB();
+        showC();
+    </script> -->
+    <!-- <script>
+        const person={
+            name:"Simran",
+            greet:function(){
+                document.write("Hello, my name is "+this.name);
+            }
+        };
+        person.greet();
+    </script> -->
+    
+</body>
+</html>  
